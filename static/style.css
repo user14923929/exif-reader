@@ -1,0 +1,11 @@
+body {
+    font-family: monospace;
+}
+
+.hide {
+    display: none;
+}
+
+.show {
+    display: block;
+}
